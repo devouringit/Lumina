@@ -1,0 +1,18 @@
+
+{
+  "name": "Lumina Read",
+  "short_name": "Lumina",
+  "description": "Neural Narrative Reader for Markdown",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3616/3616230.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Read: Markdown TTS Reader",
+  "description": "A sophisticated Markdown and Text file reader that leverages ElevenLabs for high-quality text-to-speech, with content sourced from Firebase Storage and rendered via react-markdown.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
